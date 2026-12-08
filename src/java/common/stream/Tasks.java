@@ -1,9 +1,9 @@
-package task;
+package common.stream;
 
 import java.util.*;
 import java.util.stream.Stream;
 
-public class ArrayTasks {
+public class Tasks {
 
     public static void main(String[] args) {
 //        System.out.println(anagram2("abcd", "dcba"));

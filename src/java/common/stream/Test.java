@@ -1,7 +1,5 @@
 package common.stream;
 
-import lombok.*;
-
 import java.util.ArrayList;
 import java.util.Arrays;
 import java.util.List;
@@ -13,7 +11,7 @@ import java.util.stream.Stream;
  *
  * @author naveter
  */
-public class StreamTest {
+public class Test {
 
     public static void main(String[] args) {
         sumOfObject();
@@ -21,7 +19,7 @@ public class StreamTest {
     }
 
     public static void go() {
-        StreamTest st = new StreamTest();
+        Test st = new Test();
         st.terminateOperation();
         st.funcInterfaces();
         sumOfObject();

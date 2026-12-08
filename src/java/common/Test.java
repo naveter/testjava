@@ -17,9 +17,10 @@ public class Test {
 //        Scope.go();
 //        VisitorTest.go();
 
-        StreamTest.go();
-        Stream2Test.go();
+//        common.stream.Test.go();
+//        Test2.go();
 
+        Questions100.go();
 
 
     }

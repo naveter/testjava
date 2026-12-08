@@ -6,10 +6,10 @@ import java.util.stream.Collectors;
 import java.util.stream.Stream;
 import java.util.List;
 
-public class Stream2Test {
+public class Test2 {
 
     public static void go() {
-        Stream2Test test = new Stream2Test();
+        Test2 test = new Test2();
         test.create();
         test.intermediate();
         test.terminal();
