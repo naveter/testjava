@@ -1,6 +1,8 @@
 package common;
 
 import common.stream.*;
+import common.sub.TestGenerics;
+import common.visitor.VisitorTest;
 
 /**
  * Super comment.
@@ -16,11 +18,9 @@ public class Test {
 //        TestGenerics.go();
 //        Scope.go();
 //        VisitorTest.go();
-
 //        common.stream.Test.go();
 //        Test2.go();
-
-        Questions100.go();
+//        Questions100.go();
 
 
     }

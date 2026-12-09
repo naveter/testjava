@@ -5,7 +5,7 @@ import java.util.NoSuchElementException;
 
 public class StringIterator implements Iterator<String> {
 
-    private String[] arr;
+    public String[] arr;
     private int position = 0;
 
     StringIterator(String[] arr) throws RuntimeException {

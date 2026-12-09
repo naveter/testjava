@@ -1,6 +1,5 @@
-package task;
+package common.task;
 
-import common.task.StringIterator;
 import org.junit.After;
 import org.junit.Before;
 import org.junit.Test;
