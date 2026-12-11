@@ -19,10 +19,11 @@ public class Questions100 {
         Questions100 q100 = new Questions100();
 //        q100.run1_10();
 //        q100.run11_27();
-        q100.run28_40();
+//        q100.run28_40();
 //        q100.run41_50();
 //        q100.run51_60();
 //        q100.run51_90();
+        q100.groupPart();
 
     }
 
@@ -348,6 +349,50 @@ public class Questions100 {
                 .sum();
         System.out.println("Sum of Elements > " + threshold + ": " + sum2);
 
+    }
+
+    private void groupPart() {
+        Stream<Phone> phoneStream = Stream.of(new Phone("iPhone X", "Apple", 600),
+                new Phone("Pixel 2", "Google", 500),
+                new Phone("iPhone 8", "Apple",450),
+                new Phone("Galaxy S9", "Samsung", 440),
+                new Phone("Galaxy S8", "Samsung", 340));
+
+        // совокупная цена всех ее смартфонов
+        Map<String, Integer> phonesByCompany = phoneStream.collect(
+                Collectors.groupingBy(Phone::getCompany, Collectors.summingInt(Phone::getPrice)));
+        for(Map.Entry<String, Integer> item : phonesByCompany.entrySet()){
+            System.out.println(item.getKey() + " - " + item.getValue());
+        }
+
+        // найдем для каждой компании телефон с минимальной ценой
+        Map<String, Optional<Phone>> phonesByCompany2 = phoneStream.collect(
+                Collectors.groupingBy(Phone::getCompany,
+                        Collectors.minBy(Comparator.comparing(Phone::getPrice))));
+        for(Map.Entry<String, Optional<Phone>> item : phonesByCompany2.entrySet()){
+            System.out.println(item.getKey() + " - " + item.getValue().get().getName());
+        }
+
+        // summarizing - statistic join
+
+
+    }
+
+    class Phone{
+
+        private String name;
+        private String company;
+        private int price;
+
+        public Phone(String name, String comp, int price){
+            this.name=name;
+            this.company=comp;
+            this.price = price;
+        }
+
+        public String getName() { return name; }
+        public int getPrice() { return price; }
+        public String getCompany() { return company; }
     }
 
 }
